@@ -1,0 +1,5 @@
+- El tiempo de respuesta del front es muy lento a la peticion del framework,
+ esto puede ser consultas en el front que no estan automatizadas.
+
+- Para corregir y probar se ingresaron algunas validaciones para que se busque la etiqueta
+esperando el tiempo de respuesta de cada pantalla.
